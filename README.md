@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sarocesch&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats-swart-nine.vercel.app/api?username=sarocesch&count_private=true&show_icons=true&theme=vue-dark)
 
 <!--
 **Sarocesch/Sarocesch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
